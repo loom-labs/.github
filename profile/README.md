@@ -1,8 +1,8 @@
 # Loom Labs
 
-Where [Saharsh Barve](https://github.com/saharshbarve) ships open source.
+**open source · edge · AI**
 
-Small, local-first tools. No accounts, no telemetry, nothing sent anywhere.
+Where [Saharsh Barve](https://github.com/saharshbarve) ships open source. Models that run on the device in front of you.
 
 ### Projects
 
