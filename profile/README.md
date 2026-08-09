@@ -2,7 +2,7 @@
 
 **open source · edge · AI**
 
-Where [Saharsh Barve](https://github.com/saharshbarve) ships open source. Models that run on the device in front of you.
+Where [Saharsh Barve](https://github.com/saharshbarve) ships open source.
 
 ### Projects
 
